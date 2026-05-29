@@ -1,7 +1,7 @@
 Tree : "{63DC62906A5917F3}Prefabs/Vegetation/Tree/t_populus_nigra/t_populus_nigra_3s.et" {
  ID "0F2AA6B42CA78628"
  components {
-  MeshObject "{680BA6B5982CCC9C}" {
+  MeshObject "{66A2B262FF2447EF}" {
    Object "{808E5DDBDBC95A1E}Assets/ME_Tree/palm_09.xob"
   }
  }
